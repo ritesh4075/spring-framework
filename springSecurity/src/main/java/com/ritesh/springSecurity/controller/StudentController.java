@@ -1,6 +1,7 @@
-package com.ritesh.springSecurity;
+package com.ritesh.springSecurity.controller;
 import java.util.List;
 
+import com.ritesh.springSecurity.repo.Student;
 import org.springframework.security.web.csrf.CsrfToken;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PostMapping;
@@ -9,7 +10,6 @@ import org.springframework.web.bind.annotation.RestController;
 
 import jakarta.servlet.http.HttpServletRequest;
 
-import java.text.AttributedCharacterIterator.Attribute;
 import java.util.ArrayList;
 
 

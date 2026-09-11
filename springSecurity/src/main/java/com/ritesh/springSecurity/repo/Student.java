@@ -1,4 +1,4 @@
-package com.ritesh.springSecurity;
+package com.ritesh.springSecurity.repo;
 
 public class Student{
     
